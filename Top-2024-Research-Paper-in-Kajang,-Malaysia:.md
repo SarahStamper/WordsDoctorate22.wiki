@@ -25,7 +25,7 @@ Despite their significance, research papers present a number of difficulties for
 * **Writing Proficiency:** A lot of students find it difficult to organize their papers and express themselves clearly.
 * **Formatting Requirements:** Some students find it intimidating to follow particular formatting styles (APA, MLA, etc.).
 **How Word Doctorate Is Beneficial**
-A respectable company called Words Doctorate offers thorough assistance to Kajang students who are having trouble with their research papers. Here’s how they can help:
+A respectable company called [Words Doctorate](https://www.wordsdoctorate.com) offers thorough assistance to Kajang students who are having trouble with their research papers. Here’s how they can help:
 * **Professional Advice:** Words Doctorate's team comprises seasoned experts with PhDs in various disciplines, providing personalized coaching tailored to students' needs.
 * **All-Inclusive Writing Assistance:** They offer services such as:
     * Writing research proposals
