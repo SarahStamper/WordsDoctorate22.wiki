@@ -44,7 +44,7 @@ The process of using Words Doctorate is simple:
 * **Final Submission:** Once satisfied, students can confidently submit their research paper.
 **Success Stories from Students in Kajang**
 * **Case Study 1:** An environmental science master's degree student was having trouble analyzing data for her thesis. With [Words Doctorate]'s assistance, she successfully completed her thesis, which was later published in a reputable journal.
-* **Case Study 2:** A student writing about Malaysia's economic policies struggled to organize his research paper. **Words Doctorate** (https://www.wordsdoctorate.com) helped him structure his paper logically, and his well-written work received high marks.
+* **Case Study 2:** A student writing about Malaysia's economic policies struggled to organize his research paper. **Words Doctorate**  helped him structure his paper logically, and his well-written work received high marks.
 **Advice for Composing a Successful Research Paper**
 Although expert guidance can be priceless, students who want to improve their own writing abilities should consider the following advice:
 * **Start Early:** Avoid last-minute stress by beginning your research paper as early as possible.
